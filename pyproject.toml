@@ -1,0 +1,12 @@
+[project]
+name = "neural-networks-zero-to-hero"
+version = "0.1.0"
+description = "Notes from Andrej Karpathy's Neural Networks: Zero to Hero course"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyterlab>=4.5",
+    "ipykernel>=7.0",
+    "numpy>=2.0",
+    "matplotlib>=3.10",
+    "torch>=2.11",
+]
